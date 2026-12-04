@@ -1,6 +1,6 @@
 Rank,Symbol,Company,Sector,BuyQtyCur,BuyQtyPrev,BuyPctChg,SellQtyCur,SellQtyPrev,SellPctChg,DelivPerCur,DelivPerPrev,Close,InstiNetCr,InstiDeals,RefDate,Status
-1,EMCURE,Emcure Pharmaceuticals Limited,Healthcare,5252608,321254,1535.0,4519054,274202,1548.1,53.8,54.0,2223.7,0.0,0,2026-11-26,"WEEK IN PROGRESS — daily refresh, Friday ko final"
-2,AFCONS,Afcons Infrastructure Limited,Construction,8670027,752853,1051.6,87353726,1109837,7770.9,9.0,40.4,225.43,0.0,0,2026-11-26,"WEEK IN PROGRESS — daily refresh, Friday ko final"
-3,PIIND,PI Industries Limited,Chemicals,10531594,1155437,811.5,4098126,1781857,130.0,72.0,39.3,1646.4,139.6,1,2026-11-26,"WEEK IN PROGRESS — daily refresh, Friday ko final"
-4,BEML,BEML Limited,Capital Goods,2183002,339967,542.1,12459297,570583,2083.6,14.9,37.3,2374.0,0.0,0,2026-11-26,"WEEK IN PROGRESS — daily refresh, Friday ko final"
-5,NIVABUPA,Niva Bupa Health Insurance Company Limited,Financial Services,6839328,1070646,538.8,1227498,1122989,9.3,84.8,48.8,73.73,0.0,0,2026-11-26,"WEEK IN PROGRESS — daily refresh, Friday ko final"
+1,EMCURE,Emcure Pharmaceuticals Limited,Healthcare,5402381,318607,1595.6,4584133,262774,1644.5,54.1,54.8,2210.6,0.0,0,2026-11-27,FINAL WEEKLY ✅ (Friday close)
+2,PIIND,PI Industries Limited,Chemicals,11099377,1115912,894.6,4323350,1744230,147.9,72.0,39.0,1616.8,139.6,1,2026-11-27,FINAL WEEKLY ✅ (Friday close)
+3,AFCONS,Afcons Infrastructure Limited,Construction,9028120,933715,866.9,89584087,1024091,8647.7,9.2,47.7,222.03,0.0,0,2026-11-27,FINAL WEEKLY ✅ (Friday close)
+4,TIMKEN,Timken India Limited,Capital Goods,581113,74749,677.4,196842,66351,196.7,74.7,53.0,2971.2,0.0,0,2026-11-27,FINAL WEEKLY ✅ (Friday close)
+5,IPCALAB,IPCA Laboratories Limited,Healthcare,2422638,401176,503.9,1237427,503098,146.0,66.2,44.4,1808.6,0.0,0,2026-11-27,FINAL WEEKLY ✅ (Friday close)

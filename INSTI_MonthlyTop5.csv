@@ -1,6 +1,6 @@
 Rank,Symbol,Company,Sector,BuyQtyCur,BuyQtyPrev,BuyPctChg,SellQtyCur,SellQtyPrev,SellPctChg,DelivPerCur,DelivPerPrev,Close,InstiNetCr,InstiDeals,RefDate,Status
-1,EMCURE,Emcure Pharmaceuticals Limited,Healthcare,4832744,3333385,45.0,4364297,3498931,24.7,52.5,48.8,2223.7,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
-2,AFCONS,Afcons Infrastructure Limited,Construction,6243106,6915193,-9.7,86427470,10254623,742.8,6.7,40.3,225.43,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
-3,TATAINVEST,Tata Investment Corporation Limited,Financial Services,1370891,2328174,-41.1,13428393,5812684,131.0,9.3,28.6,613.6,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
-4,TEJASNET,Tejas Networks Limited,Telecommunication,3002284,5481653,-45.2,33266611,12406225,168.1,8.3,30.6,436.7,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
-5,COHANCE,Cohance Lifesciences Limited,Healthcare,3029272,6886870,-56.0,16081212,20270939,-20.7,15.9,25.4,520.45,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+1,EMCURE,Emcure Pharmaceuticals Limited,Healthcare,5021236,3333385,50.6,4455611,3498931,27.3,53.0,48.8,2210.6,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+2,AFCONS,Afcons Infrastructure Limited,Construction,6899254,6915193,-0.2,88777012,10254623,765.7,7.2,40.3,222.03,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+3,TIMKEN,Timken India Limited,Capital Goods,473218,523432,-9.6,129897,365497,-64.5,78.5,58.9,2971.2,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+4,OLAELEC,Ola Electric Mobility Limited,Automobile and Auto Components,154446566,190058458,-18.7,730501542,800780290,-8.8,17.5,19.2,34.11,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+5,TATAINVEST,Tata Investment Corporation Limited,Financial Services,1634416,2328174,-29.8,14765346,5812684,154.0,10.0,28.6,640.7,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
