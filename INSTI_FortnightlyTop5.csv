@@ -1,6 +1,6 @@
 Rank,Symbol,Company,Sector,BuyQtyCur,BuyQtyPrev,BuyPctChg,SellQtyCur,SellQtyPrev,SellPctChg,DelivPerCur,DelivPerPrev,Close,InstiNetCr,InstiDeals,RefDate,Status
-1,APLAPOLLO,APL Apollo Tubes Limited,Capital Goods,62537947,4359378,1334.6,109895373,5084458,2061.4,36.3,46.2,1560.0,-437.07,5,2026-11-20,"FORTNIGHT IN PROGRESS — daily refresh, har month ki 16th ko final"
-2,LGEINDIA,LG Electronics India Limited,Consumer Durables,20333570,4075782,398.9,6025411,2815539,114.0,77.1,59.1,1733.2,0.0,0,2026-11-20,"FORTNIGHT IN PROGRESS — daily refresh, har month ki 16th ko final"
-3,JWL,Jupiter Wagons Limited,Capital Goods,20174868,4113874,390.4,198403613,10835463,1731.1,9.2,27.5,208.63,0.53,14,2026-11-20,"FORTNIGHT IN PROGRESS — daily refresh, har month ki 16th ko final"
-4,ADANIGREEN,Adani Green Energy Limited,Power,41251840,9118446,352.4,23548443,12276143,91.8,63.7,42.6,1205.0,0.0,0,2026-11-20,"FORTNIGHT IN PROGRESS — daily refresh, har month ki 16th ko final"
-5,COHANCE,Cohance Lifesciences Limited,Healthcare,8794568,1992306,341.4,36494542,3582088,918.8,19.4,35.7,549.35,0.0,0,2026-11-20,"FORTNIGHT IN PROGRESS — daily refresh, har month ki 16th ko final"
+1,ADANIPOWER,Adani Power Limited,Power,896053877,75426136,1088.0,454221017,110648507,310.5,66.4,40.5,186.94,-10153.37,2,2026-11-23,"FORTNIGHT IN PROGRESS — daily refresh, har month ki 16th ko final"
+2,APLAPOLLO,APL Apollo Tubes Limited,Capital Goods,56421066,12140834,364.7,93035004,23424109,297.2,37.8,34.1,1568.2,-433.61,3,2026-11-23,"FORTNIGHT IN PROGRESS — daily refresh, har month ki 16th ko final"
+3,JWL,Jupiter Wagons Limited,Capital Goods,20220971,4552085,344.2,199088144,11484146,1633.6,9.2,28.4,207.82,0.53,14,2026-11-23,"FORTNIGHT IN PROGRESS — daily refresh, har month ki 16th ko final"
+4,AFCONS,Afcons Infrastructure Limited,Construction,11078912,2639228,319.8,102770428,6686909,1436.9,9.7,28.3,228.71,0.0,0,2026-11-23,"FORTNIGHT IN PROGRESS — daily refresh, har month ki 16th ko final"
+5,COHANCE,Cohance Lifesciences Limited,Healthcare,9089575,2300672,295.1,37551281,4133350,808.5,19.5,35.8,557.75,0.0,0,2026-11-23,"FORTNIGHT IN PROGRESS — daily refresh, har month ki 16th ko final"
