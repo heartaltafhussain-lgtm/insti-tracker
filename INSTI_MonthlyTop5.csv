@@ -1,6 +1,6 @@
 Rank,Symbol,Company,Sector,BuyQtyCur,BuyQtyPrev,BuyPctChg,SellQtyCur,SellQtyPrev,SellPctChg,DelivPerCur,DelivPerPrev,Close,InstiNetCr,InstiDeals,RefDate,Status
-1,EMCURE,Emcure Pharmaceuticals Limited,Healthcare,5021236,3333385,50.6,4455611,3498931,27.3,53.0,48.8,2210.6,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
-2,AFCONS,Afcons Infrastructure Limited,Construction,6899254,6915193,-0.2,88777012,10254623,765.7,7.2,40.3,222.03,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
-3,TIMKEN,Timken India Limited,Capital Goods,473218,523432,-9.6,129897,365497,-64.5,78.5,58.9,2971.2,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
-4,OLAELEC,Ola Electric Mobility Limited,Automobile and Auto Components,154446566,190058458,-18.7,730501542,800780290,-8.8,17.5,19.2,34.11,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
-5,TATAINVEST,Tata Investment Corporation Limited,Financial Services,1634416,2328174,-29.8,14765346,5812684,154.0,10.0,28.6,640.7,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+1,EMCURE,Emcure Pharmaceuticals Limited,Healthcare,5294688,3333385,58.8,4602471,3498931,31.5,53.5,48.8,2231.2,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+2,AFCONS,Afcons Infrastructure Limited,Construction,7193016,6915193,4.0,89272863,10254623,770.6,7.5,40.3,217.81,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+3,OLAELEC,Ola Electric Mobility Limited,Automobile and Auto Components,193955912,190058458,2.1,883679575,800780290,10.4,18.0,19.2,32.27,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+4,TIMKEN,Timken India Limited,Capital Goods,486111,523432,-7.1,142038,365497,-61.1,77.4,58.9,2981.7,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+5,TATAINVEST,Tata Investment Corporation Limited,Financial Services,1736157,2328174,-25.4,14969178,5812684,157.5,10.4,28.6,627.75,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
