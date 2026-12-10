@@ -1,6 +1,6 @@
 Rank,Symbol,Company,Sector,BuyQtyCur,BuyQtyPrev,BuyPctChg,SellQtyCur,SellQtyPrev,SellPctChg,DelivPerCur,DelivPerPrev,Close,InstiNetCr,InstiDeals,RefDate,Status
-1,ADANIPOWER,Adani Power Limited,Power,845084691,159584459,429.6,401383178,214466807,87.2,67.8,42.7,186.94,-10153.37,2,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
-2,EMCURE,Emcure Pharmaceuticals Limited,Healthcare,5449912,3333385,63.5,4662400,3498931,33.3,53.9,48.8,2216.5,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
-3,AFCONS,Afcons Infrastructure Limited,Construction,8160365,6915193,18.0,101178276,10254623,886.7,7.5,40.3,228.71,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
-4,OLAELEC,Ola Electric Mobility Limited,Automobile and Auto Components,223292075,190058458,17.5,995712181,800780290,24.3,18.3,19.2,31.4,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
-5,TIMKEN,Timken India Limited,Capital Goods,493137,523432,-5.8,151136,365497,-58.6,76.5,58.9,2969.4,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+1,ADANIPOWER,Adani Power Limited,Power,908848084,159584459,469.5,470409834,214466807,119.3,65.9,42.7,185.7,-10153.37,2,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+2,EMCURE,Emcure Pharmaceuticals Limited,Healthcare,5575270,3333385,67.3,4771066,3498931,36.4,53.9,48.8,2199.0,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+3,OLAELEC,Ola Electric Mobility Limited,Automobile and Auto Components,284786688,190058458,49.8,1291579602,800780290,61.3,18.1,19.2,33.97,0.28,2,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+4,AFCONS,Afcons Infrastructure Limited,Construction,8598635,6915193,24.3,101934438,10254623,894.0,7.8,40.3,221.72,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
+5,BERGEPAINT,Berger Paints (I) Limited,Consumer Durables,5012728,4063513,23.4,1598885,4047173,-60.5,75.8,50.1,445.5,0.0,0,2026-11-30,"MONTH IN PROGRESS — daily refresh, month-end ko final"
