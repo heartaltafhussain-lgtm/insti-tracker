@@ -1,8 +1,12 @@
 Rank,Symbol,Company,Sector,WeeklyBuyPct,FortnightlyBuyPct,MonthlyBuyPct,CombinedScore,Close,InstiNetCr,InstiDeals
-1,ADANIPOWER,Adani Power Limited,Power,2061.3,977.4,486.3,3525.0,189.5,-10153.37,2
-2,TRIDENT,Trident Limited,Textiles,309.1,283.7,15.4,608.2,27.9,0.0,0
-3,OLAELEC,Ola Electric Mobility Limited,Automobile and Auto Components,243.2,203.1,63.9,510.2,33.81,0.28,2
-4,BERGEPAINT,Berger Paints (I) Limited,Consumer Durables,265.4,176.9,26.7,469.0,440.9,0.0,0
-5,TATAELXSI,Tata Elxsi Limited,Information Technology,250.7,176.6,9.5,436.8,4034.2,1.32,4
-6,TIMKEN,Timken India Limited,Capital Goods,123.7,189.7,6.1,319.5,2987.1,0.0,0
-7,TECHM,Tech Mahindra Limited,Information Technology,96.0,179.5,1.6,277.1,947.8,0.0,0
+1,ADANIPOWER,Adani Power Limited,Power,2132.6,992.9,492.1,3617.6,188.49,-10153.37,2
+2,TRIDENT,Trident Limited,Textiles,441.5,391.5,36.5,869.5,26.71,0.0,0
+3,TATAELXSI,Tata Elxsi Limited,Information Technology,320.0,187.0,23.5,530.5,3915.0,1.32,4
+4,BERGEPAINT,Berger Paints (I) Limited,Consumer Durables,152.3,247.1,61.4,460.8,439.35,0.0,0
+5,ANTHEM,Anthem Biosciences Limited,Healthcare,168.7,210.4,0.4,379.5,1022.0,0.0,0
+6,JSWENERGY,JSW Energy Limited,Power,198.4,176.0,3.6,378.0,493.75,0.0,0
+7,CARBORUNIV,Carborundum Universal Limited,Capital Goods,199.8,107.3,6.6,313.7,1088.9,0.0,0
+8,OLAELEC,Ola Electric Mobility Limited,Automobile and Auto Components,7.7,220.6,71.9,300.2,33.38,0.28,2
+9,TECHM,Tech Mahindra Limited,Information Technology,78.9,198.9,10.7,288.5,955.5,0.0,0
+10,SWIGGY,Swiggy Limited,Consumer Services,109.9,160.3,8.3,278.5,217.23,-8.84,4
+11,ZENTEC,Zen Technologies Limited,Capital Goods,0.1,187.3,3.6,191.0,1993.9,0.0,0
